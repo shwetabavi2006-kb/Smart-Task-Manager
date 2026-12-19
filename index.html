@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Smart Task Manager</h1>
+            <p>Organize your day. Achieve your goals.</p>
+        </header>
+
+        <section class="task-form">
+            <input type="text" id="taskInput"
+                placeholder="Enter your task...">
+
+            <select id="category">
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+                <option value="Study">Study</option>
+            </select>
+
+            <input type="date" id="dueDate">
+
+            <button id="addTask">Add Task</button>
+        </section>
+
+        <section class="filters">
+            <button class="filter active" data-filter="All">All</button>
+            <button class="filter" data-filter="Active">Active</button>
+            <button class="filter" data-filter="Completed">Completed</button>
+        </section>
+
+        <div id="taskList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
